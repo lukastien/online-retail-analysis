@@ -50,11 +50,27 @@ All analysis lives in a single Jupyter notebook: [`notebooks/analysis.ipynb`](no
 
 ---
 
+## Business Recommendations
+
+Each insight above points to a specific, testable action:
+
+| Insight | Recommendation |
+|---------|-----------------|
+| Top 20 products drive ~15% of revenue | **Prioritize inventory and marketing spend on the bestseller SKUs.** Stockouts on these items carry outsized revenue risk — set higher safety-stock thresholds and feature them more prominently in email/on-site promotion. |
+| Top 10% of customers drive ~61% of revenue | **Build a retention/VIP program for high-value accounts.** Losing even a handful of top spenders is costly at this level of concentration — consider early access to new products, loyalty discounts, or a dedicated account contact for this segment. |
+| Revenue peaks sharply in Q4 (Nov 2011) | **Front-load inventory and marketing for Q4, and test demand-smoothing offers in the off-peak months.** A pre-holiday promotional push in Sept/Oct could capture demand before the peak, while Q1–Q2 discount campaigns could reduce the trough-to-peak gap. |
+| Top products are low-cost gift/home-decor items | **Expand the catalog in this specific category rather than diversifying broadly.** Since the winning products cluster around a clear category and price point, new product sourcing should look for adjacent items in the same niche rather than spreading investment across unrelated categories. |
+| High customer concentration + seasonal peak overlap | **Target top customers specifically ahead of Q4.** Since the same small customer segment already drives most revenue, an early-access or pre-holiday outreach campaign aimed specifically at this group is likely to have a higher return than a broad seasonal campaign. |
+
+---
+
 ## Visual Highlights
 
 ### Top products by revenue
 
 A small number of SKUs drive a meaningful share of total income. Stock availability and promotion of these items should be prioritised.
+
+**→ Suggestion:** Set minimum stock-level alerts specifically for these top 20 SKUs, and test featuring them in the homepage/email banner rotation to see if visibility further lifts their (already high) share of revenue.
 
 <p align="center">
   <img src="images/top_20_products_by_revenue.png" alt="Top 20 products by revenue" width="750"/>
@@ -64,6 +80,8 @@ A small number of SKUs drive a meaningful share of total income. Stock availabil
 
 Revenue is heavily skewed toward top spenders. Retention programmes targeting the highest-value customers offer the greatest return.
 
+**→ Suggestion:** Segment this top decile out of the general customer list and pilot a small-scale retention offer (e.g., early access or a loyalty discount) before rolling out more broadly — the concentration here means even a modest lift in retention has an outsized revenue impact.
+
 <p align="center">
   <img src="images/pareto_customer_revenue.png" alt="Pareto analysis of customer revenue" width="750"/>
 </p>
@@ -71,6 +89,8 @@ Revenue is heavily skewed toward top spenders. Retention programmes targeting th
 ### Top customers by spending
 
 A handful of accounts spend far above the average, reinforcing the need for VIP-style retention strategies.
+
+**→ Suggestion:** Reach out directly to the top 10–20 accounts identified here to understand what's driving their repeat spend — the qualitative "why" behind this chart could inform a scalable retention strategy for the broader top-decile segment.
 
 <p align="center">
   <img src="images/top_20_customers_by_spending.png" alt="Top 20 customers by spending" width="750"/>
